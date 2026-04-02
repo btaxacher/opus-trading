@@ -1,0 +1,46 @@
+{
+  "riskLimits": {
+    "maxPositionPct": 15,
+    "maxSectorPct": 30,
+    "maxRiskPerTradePct": 2,
+    "maxGrossExposurePct": 90,
+    "drawdownCircuitBreakerPct": 10,
+    "monthlyLossLimitPct": 5,
+    "minCashReservePct": 10
+  },
+  "scoringWeights": {
+    "fundamental": 0.30,
+    "technical": 0.35,
+    "sentiment": 0.10,
+    "regime": 0.25
+  },
+  "api": {
+    "fmpApiKey": "YOUR_FMP_API_KEY",
+    "finnhubApiKey": "YOUR_FINNHUB_API_KEY",
+    "fredApiKey": "YOUR_FRED_API_KEY",
+    "cacheTtl": {
+      "pricesMs": 900000,
+      "fundamentalsMs": 86400000,
+      "newsMs": 3600000
+    }
+  },
+  "paths": {
+    "portfolio": "state/portfolio.json",
+    "navHistory": "state/nav-history.json",
+    "cache": "data/cache",
+    "journal": "journal"
+  },
+  "featureFlags": {
+    "v2_portfolio_sim": false,
+    "v2_walk_forward": false,
+    "v2_pattern_calibration": false,
+    "v2_sentiment_nlp": false,
+    "v2_fcf_yield": false,
+    "v2_sector_pe": false,
+    "v2_insider_scoring": false,
+    "v2_trailing_stops": true,
+    "v2_vix_sizing": true,
+    "v2_consecutive_loss": true,
+    "v3_fred_regime": true
+  }
+}

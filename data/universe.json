@@ -1,0 +1,1351 @@
+{
+  "lastUpdated": "2026-03-15",
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "marketCapBln": 3200,
+      "avgVolume": 55000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "AAPL"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "sector": "Technology",
+      "marketCapBln": 3100,
+      "avgVolume": 22000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "MSFT"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Communication Services",
+      "marketCapBln": 2100,
+      "avgVolume": 25000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "GOOGL"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 2000,
+      "avgVolume": 42000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "AMZN"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "sector": "Technology",
+      "marketCapBln": 2800,
+      "avgVolume": 45000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "NVDA"
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc.",
+      "sector": "Communication Services",
+      "marketCapBln": 1500,
+      "avgVolume": 18000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "META"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 800,
+      "avgVolume": 95000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "TSLA"
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway B",
+      "sector": "Financials",
+      "marketCapBln": 900,
+      "avgVolume": 3500000,
+      "exchange": "NYSE",
+      "yahooTicker": "BRK-B"
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly & Co.",
+      "sector": "Healthcare",
+      "marketCapBln": 750,
+      "avgVolume": 4200000,
+      "exchange": "NYSE",
+      "yahooTicker": "LLY"
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "marketCapBln": 560,
+      "avgVolume": 7500000,
+      "exchange": "NYSE",
+      "yahooTicker": "V"
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group",
+      "sector": "Healthcare",
+      "marketCapBln": 520,
+      "avgVolume": 3800000,
+      "exchange": "NYSE",
+      "yahooTicker": "UNH"
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "sector": "Financials",
+      "marketCapBln": 580,
+      "avgVolume": 9000000,
+      "exchange": "NYSE",
+      "yahooTicker": "JPM"
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Inc.",
+      "sector": "Financials",
+      "marketCapBln": 440,
+      "avgVolume": 3200000,
+      "exchange": "NYSE",
+      "yahooTicker": "MA"
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "marketCapBln": 380,
+      "avgVolume": 7200000,
+      "exchange": "NYSE",
+      "yahooTicker": "JNJ"
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil Corp.",
+      "sector": "Energy",
+      "marketCapBln": 450,
+      "avgVolume": 15000000,
+      "exchange": "NYSE",
+      "yahooTicker": "XOM"
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble Co.",
+      "sector": "Consumer Staples",
+      "marketCapBln": 370,
+      "avgVolume": 6800000,
+      "exchange": "NYSE",
+      "yahooTicker": "PG"
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot Inc.",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 360,
+      "avgVolume": 4000000,
+      "exchange": "NYSE",
+      "yahooTicker": "HD"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "marketCapBln": 680,
+      "avgVolume": 5500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "AVGO"
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corp.",
+      "sector": "Energy",
+      "marketCapBln": 290,
+      "avgVolume": 7500000,
+      "exchange": "NYSE",
+      "yahooTicker": "CVX"
+    },
+    {
+      "ticker": "MRK",
+      "name": "Merck & Co.",
+      "sector": "Healthcare",
+      "marketCapBln": 300,
+      "avgVolume": 9500000,
+      "exchange": "NYSE",
+      "yahooTicker": "MRK"
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "sector": "Healthcare",
+      "marketCapBln": 310,
+      "avgVolume": 7000000,
+      "exchange": "NYSE",
+      "yahooTicker": "ABBV"
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale",
+      "sector": "Consumer Staples",
+      "marketCapBln": 370,
+      "avgVolume": 2500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "COST"
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola Co.",
+      "sector": "Consumer Staples",
+      "marketCapBln": 260,
+      "avgVolume": 12000000,
+      "exchange": "NYSE",
+      "yahooTicker": "KO"
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc.",
+      "sector": "Consumer Staples",
+      "marketCapBln": 230,
+      "avgVolume": 5500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "PEP"
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce Inc.",
+      "sector": "Technology",
+      "marketCapBln": 280,
+      "avgVolume": 6200000,
+      "exchange": "NYSE",
+      "yahooTicker": "CRM"
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "sector": "Technology",
+      "marketCapBln": 240,
+      "avgVolume": 3800000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "ADBE"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "sector": "Technology",
+      "marketCapBln": 220,
+      "avgVolume": 48000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "AMD"
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix Inc.",
+      "sector": "Communication Services",
+      "marketCapBln": 280,
+      "avgVolume": 5500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "NFLX"
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "sector": "Consumer Staples",
+      "marketCapBln": 450,
+      "avgVolume": 8000000,
+      "exchange": "NYSE",
+      "yahooTicker": "WMT"
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "Healthcare",
+      "marketCapBln": 200,
+      "avgVolume": 1800000,
+      "exchange": "NYSE",
+      "yahooTicker": "TMO"
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corp.",
+      "sector": "Technology",
+      "marketCapBln": 110,
+      "avgVolume": 42000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "INTC"
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "sector": "Materials",
+      "marketCapBln": 210,
+      "avgVolume": 2800000,
+      "exchange": "NYSE",
+      "yahooTicker": "LIN"
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems Inc.",
+      "sector": "Technology",
+      "marketCapBln": 230,
+      "avgVolume": 18000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "CSCO"
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture plc",
+      "sector": "Technology",
+      "marketCapBln": 200,
+      "avgVolume": 2200000,
+      "exchange": "NYSE",
+      "yahooTicker": "ACN"
+    },
+    {
+      "ticker": "ABT",
+      "name": "Abbott Laboratories",
+      "sector": "Healthcare",
+      "marketCapBln": 190,
+      "avgVolume": 5500000,
+      "exchange": "NYSE",
+      "yahooTicker": "ABT"
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corp.",
+      "sector": "Technology",
+      "marketCapBln": 310,
+      "avgVolume": 8500000,
+      "exchange": "NYSE",
+      "yahooTicker": "ORCL"
+    },
+    {
+      "ticker": "DHR",
+      "name": "Danaher Corp.",
+      "sector": "Healthcare",
+      "marketCapBln": 170,
+      "avgVolume": 3200000,
+      "exchange": "NYSE",
+      "yahooTicker": "DHR"
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Co.",
+      "sector": "Communication Services",
+      "marketCapBln": 190,
+      "avgVolume": 9500000,
+      "exchange": "NYSE",
+      "yahooTicker": "DIS"
+    },
+    {
+      "ticker": "PM",
+      "name": "Philip Morris Intl",
+      "sector": "Consumer Staples",
+      "marketCapBln": 180,
+      "avgVolume": 4500000,
+      "exchange": "NYSE",
+      "yahooTicker": "PM"
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm Inc.",
+      "sector": "Technology",
+      "marketCapBln": 190,
+      "avgVolume": 7500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "QCOM"
+    },
+    {
+      "ticker": "TXN",
+      "name": "Texas Instruments",
+      "sector": "Technology",
+      "marketCapBln": 170,
+      "avgVolume": 5200000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "TXN"
+    },
+    {
+      "ticker": "NKE",
+      "name": "Nike Inc.",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 130,
+      "avgVolume": 9000000,
+      "exchange": "NYSE",
+      "yahooTicker": "NKE"
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast Corp.",
+      "sector": "Communication Services",
+      "marketCapBln": 160,
+      "avgVolume": 18000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "CMCSA"
+    },
+    {
+      "ticker": "MS",
+      "name": "Morgan Stanley",
+      "sector": "Financials",
+      "marketCapBln": 160,
+      "avgVolume": 8500000,
+      "exchange": "NYSE",
+      "yahooTicker": "MS"
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs Group",
+      "sector": "Financials",
+      "marketCapBln": 150,
+      "avgVolume": 2800000,
+      "exchange": "NYSE",
+      "yahooTicker": "GS"
+    },
+    {
+      "ticker": "BA",
+      "name": "Boeing Co.",
+      "sector": "Industrials",
+      "marketCapBln": 130,
+      "avgVolume": 8000000,
+      "exchange": "NYSE",
+      "yahooTicker": "BA"
+    },
+    {
+      "ticker": "LOW",
+      "name": "Lowe's Companies",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 140,
+      "avgVolume": 3200000,
+      "exchange": "NYSE",
+      "yahooTicker": "LOW"
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "sector": "Industrials",
+      "marketCapBln": 170,
+      "avgVolume": 3500000,
+      "exchange": "NYSE",
+      "yahooTicker": "CAT"
+    },
+    {
+      "ticker": "UNP",
+      "name": "Union Pacific Corp.",
+      "sector": "Industrials",
+      "marketCapBln": 150,
+      "avgVolume": 3200000,
+      "exchange": "NYSE",
+      "yahooTicker": "UNP"
+    },
+    {
+      "ticker": "GE",
+      "name": "GE Aerospace",
+      "sector": "Industrials",
+      "marketCapBln": 190,
+      "avgVolume": 6500000,
+      "exchange": "NYSE",
+      "yahooTicker": "GE"
+    },
+    {
+      "ticker": "RTX",
+      "name": "RTX Corp.",
+      "sector": "Industrials",
+      "marketCapBln": 150,
+      "avgVolume": 5000000,
+      "exchange": "NYSE",
+      "yahooTicker": "RTX"
+    },
+    {
+      "ticker": "AXP",
+      "name": "American Express Co.",
+      "sector": "Financials",
+      "marketCapBln": 170,
+      "avgVolume": 3200000,
+      "exchange": "NYSE",
+      "yahooTicker": "AXP"
+    },
+    {
+      "ticker": "SPGI",
+      "name": "S&P Global Inc.",
+      "sector": "Financials",
+      "marketCapBln": 140,
+      "avgVolume": 1800000,
+      "exchange": "NYSE",
+      "yahooTicker": "SPGI"
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical",
+      "sector": "Healthcare",
+      "marketCapBln": 160,
+      "avgVolume": 2500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "ISRG"
+    },
+    {
+      "ticker": "BKNG",
+      "name": "Booking Holdings",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 140,
+      "avgVolume": 550000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "BKNG"
+    },
+    {
+      "ticker": "MDT",
+      "name": "Medtronic plc",
+      "sector": "Healthcare",
+      "marketCapBln": 110,
+      "avgVolume": 5500000,
+      "exchange": "NYSE",
+      "yahooTicker": "MDT"
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer Inc.",
+      "sector": "Healthcare",
+      "marketCapBln": 150,
+      "avgVolume": 28000000,
+      "exchange": "NYSE",
+      "yahooTicker": "PFE"
+    },
+    {
+      "ticker": "AMGN",
+      "name": "Amgen Inc.",
+      "sector": "Healthcare",
+      "marketCapBln": 150,
+      "avgVolume": 3200000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "AMGN"
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T Inc.",
+      "sector": "Communication Services",
+      "marketCapBln": 140,
+      "avgVolume": 32000000,
+      "exchange": "NYSE",
+      "yahooTicker": "T"
+    },
+    {
+      "ticker": "VZ",
+      "name": "Verizon Communications",
+      "sector": "Communication Services",
+      "marketCapBln": 170,
+      "avgVolume": 18000000,
+      "exchange": "NYSE",
+      "yahooTicker": "VZ"
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy Inc.",
+      "sector": "Utilities",
+      "marketCapBln": 150,
+      "avgVolume": 8500000,
+      "exchange": "NYSE",
+      "yahooTicker": "NEE"
+    },
+    {
+      "ticker": "HON",
+      "name": "Honeywell Intl",
+      "sector": "Industrials",
+      "marketCapBln": 130,
+      "avgVolume": 3500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "HON"
+    },
+    {
+      "ticker": "DE",
+      "name": "Deere & Co.",
+      "sector": "Industrials",
+      "marketCapBln": 120,
+      "avgVolume": 2200000,
+      "exchange": "NYSE",
+      "yahooTicker": "DE"
+    },
+    {
+      "ticker": "SYK",
+      "name": "Stryker Corp.",
+      "sector": "Healthcare",
+      "marketCapBln": 120,
+      "avgVolume": 1800000,
+      "exchange": "NYSE",
+      "yahooTicker": "SYK"
+    },
+    {
+      "ticker": "BLK",
+      "name": "BlackRock Inc.",
+      "sector": "Financials",
+      "marketCapBln": 130,
+      "avgVolume": 700000,
+      "exchange": "NYSE",
+      "yahooTicker": "BLK"
+    },
+    {
+      "ticker": "MMM",
+      "name": "3M Co.",
+      "sector": "Industrials",
+      "marketCapBln": 55,
+      "avgVolume": 4500000,
+      "exchange": "NYSE",
+      "yahooTicker": "MMM"
+    },
+    {
+      "ticker": "CB",
+      "name": "Chubb Limited",
+      "sector": "Financials",
+      "marketCapBln": 100,
+      "avgVolume": 1800000,
+      "exchange": "NYSE",
+      "yahooTicker": "CB"
+    },
+    {
+      "ticker": "SCHW",
+      "name": "Charles Schwab Corp.",
+      "sector": "Financials",
+      "marketCapBln": 120,
+      "avgVolume": 7500000,
+      "exchange": "NYSE",
+      "yahooTicker": "SCHW"
+    },
+    {
+      "ticker": "CI",
+      "name": "Cigna Group",
+      "sector": "Healthcare",
+      "marketCapBln": 100,
+      "avgVolume": 2200000,
+      "exchange": "NYSE",
+      "yahooTicker": "CI"
+    },
+    {
+      "ticker": "ELV",
+      "name": "Elevance Health",
+      "sector": "Healthcare",
+      "marketCapBln": 110,
+      "avgVolume": 1500000,
+      "exchange": "NYSE",
+      "yahooTicker": "ELV"
+    },
+    {
+      "ticker": "SO",
+      "name": "Southern Co.",
+      "sector": "Utilities",
+      "marketCapBln": 85,
+      "avgVolume": 5200000,
+      "exchange": "NYSE",
+      "yahooTicker": "SO"
+    },
+    {
+      "ticker": "DUK",
+      "name": "Duke Energy Corp.",
+      "sector": "Utilities",
+      "marketCapBln": 80,
+      "avgVolume": 3500000,
+      "exchange": "NYSE",
+      "yahooTicker": "DUK"
+    },
+    {
+      "ticker": "CL",
+      "name": "Colgate-Palmolive Co.",
+      "sector": "Consumer Staples",
+      "marketCapBln": 75,
+      "avgVolume": 3200000,
+      "exchange": "NYSE",
+      "yahooTicker": "CL"
+    },
+    {
+      "ticker": "ICE",
+      "name": "Intercontinental Exchange",
+      "sector": "Financials",
+      "marketCapBln": 80,
+      "avgVolume": 2500000,
+      "exchange": "NYSE",
+      "yahooTicker": "ICE"
+    },
+    {
+      "ticker": "SHW",
+      "name": "Sherwin-Williams Co.",
+      "sector": "Materials",
+      "marketCapBln": 85,
+      "avgVolume": 1500000,
+      "exchange": "NYSE",
+      "yahooTicker": "SHW"
+    },
+    {
+      "ticker": "MO",
+      "name": "Altria Group Inc.",
+      "sector": "Consumer Staples",
+      "marketCapBln": 80,
+      "avgVolume": 8500000,
+      "exchange": "NYSE",
+      "yahooTicker": "MO"
+    },
+    {
+      "ticker": "APD",
+      "name": "Air Products & Chemicals",
+      "sector": "Materials",
+      "marketCapBln": 65,
+      "avgVolume": 1200000,
+      "exchange": "NYSE",
+      "yahooTicker": "APD"
+    },
+    {
+      "ticker": "CME",
+      "name": "CME Group Inc.",
+      "sector": "Financials",
+      "marketCapBln": 75,
+      "avgVolume": 2200000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "CME"
+    },
+    {
+      "ticker": "FDX",
+      "name": "FedEx Corp.",
+      "sector": "Industrials",
+      "marketCapBln": 60,
+      "avgVolume": 2200000,
+      "exchange": "NYSE",
+      "yahooTicker": "FDX"
+    },
+    {
+      "ticker": "COP",
+      "name": "ConocoPhillips",
+      "sector": "Energy",
+      "marketCapBln": 140,
+      "avgVolume": 6500000,
+      "exchange": "NYSE",
+      "yahooTicker": "COP"
+    },
+    {
+      "ticker": "SLB",
+      "name": "Schlumberger Ltd.",
+      "sector": "Energy",
+      "marketCapBln": 65,
+      "avgVolume": 9500000,
+      "exchange": "NYSE",
+      "yahooTicker": "SLB"
+    },
+    {
+      "ticker": "EOG",
+      "name": "EOG Resources Inc.",
+      "sector": "Energy",
+      "marketCapBln": 70,
+      "avgVolume": 3500000,
+      "exchange": "NYSE",
+      "yahooTicker": "EOG"
+    },
+    {
+      "ticker": "PSX",
+      "name": "Phillips 66",
+      "sector": "Energy",
+      "marketCapBln": 55,
+      "avgVolume": 2800000,
+      "exchange": "NYSE",
+      "yahooTicker": "PSX"
+    },
+    {
+      "ticker": "EMR",
+      "name": "Emerson Electric Co.",
+      "sector": "Industrials",
+      "marketCapBln": 60,
+      "avgVolume": 2800000,
+      "exchange": "NYSE",
+      "yahooTicker": "EMR"
+    },
+    {
+      "ticker": "WM",
+      "name": "Waste Management Inc.",
+      "sector": "Industrials",
+      "marketCapBln": 80,
+      "avgVolume": 2200000,
+      "exchange": "NYSE",
+      "yahooTicker": "WM"
+    },
+    {
+      "ticker": "ITW",
+      "name": "Illinois Tool Works",
+      "sector": "Industrials",
+      "marketCapBln": 70,
+      "avgVolume": 1500000,
+      "exchange": "NYSE",
+      "yahooTicker": "ITW"
+    },
+    {
+      "ticker": "ADI",
+      "name": "Analog Devices Inc.",
+      "sector": "Technology",
+      "marketCapBln": 100,
+      "avgVolume": 3800000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "ADI"
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "sector": "Technology",
+      "marketCapBln": 100,
+      "avgVolume": 22000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "MU"
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials Inc.",
+      "sector": "Technology",
+      "marketCapBln": 140,
+      "avgVolume": 7500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "AMAT"
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corp.",
+      "sector": "Technology",
+      "marketCapBln": 95,
+      "avgVolume": 2200000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "LRCX"
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys Inc.",
+      "sector": "Technology",
+      "marketCapBln": 80,
+      "avgVolume": 1500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "SNPS"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA Corp.",
+      "sector": "Technology",
+      "marketCapBln": 90,
+      "avgVolume": 1800000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "KLAC"
+    },
+    {
+      "ticker": "MCK",
+      "name": "McKesson Corp.",
+      "sector": "Healthcare",
+      "marketCapBln": 70,
+      "avgVolume": 1200000,
+      "exchange": "NYSE",
+      "yahooTicker": "MCK"
+    },
+    {
+      "ticker": "PNC",
+      "name": "PNC Financial Services",
+      "sector": "Financials",
+      "marketCapBln": 70,
+      "avgVolume": 2500000,
+      "exchange": "NYSE",
+      "yahooTicker": "PNC"
+    },
+    {
+      "ticker": "USB",
+      "name": "U.S. Bancorp",
+      "sector": "Financials",
+      "marketCapBln": 65,
+      "avgVolume": 6500000,
+      "exchange": "NYSE",
+      "yahooTicker": "USB"
+    },
+    {
+      "ticker": "TJX",
+      "name": "TJX Companies Inc.",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 120,
+      "avgVolume": 5500000,
+      "exchange": "NYSE",
+      "yahooTicker": "TJX"
+    },
+    {
+      "ticker": "SBUX",
+      "name": "Starbucks Corp.",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 105,
+      "avgVolume": 7500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "SBUX"
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's Corp.",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 200,
+      "avgVolume": 3200000,
+      "exchange": "NYSE",
+      "yahooTicker": "MCD"
+    },
+    {
+      "ticker": "MDLZ",
+      "name": "Mondelez Intl",
+      "sector": "Consumer Staples",
+      "marketCapBln": 90,
+      "avgVolume": 6500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "MDLZ"
+    },
+    {
+      "ticker": "GD",
+      "name": "General Dynamics",
+      "sector": "Industrials",
+      "marketCapBln": 75,
+      "avgVolume": 1500000,
+      "exchange": "NYSE",
+      "yahooTicker": "GD"
+    },
+    {
+      "ticker": "LMT",
+      "name": "Lockheed Martin Corp.",
+      "sector": "Industrials",
+      "marketCapBln": 115,
+      "avgVolume": 1500000,
+      "exchange": "NYSE",
+      "yahooTicker": "LMT"
+    },
+    {
+      "ticker": "NOC",
+      "name": "Northrop Grumman Corp.",
+      "sector": "Industrials",
+      "marketCapBln": 70,
+      "avgVolume": 1200000,
+      "exchange": "NYSE",
+      "yahooTicker": "NOC"
+    },
+    {
+      "ticker": "ECL",
+      "name": "Ecolab Inc.",
+      "sector": "Materials",
+      "marketCapBln": 60,
+      "avgVolume": 1500000,
+      "exchange": "NYSE",
+      "yahooTicker": "ECL"
+    },
+    {
+      "ticker": "FCX",
+      "name": "Freeport-McMoRan Inc.",
+      "sector": "Materials",
+      "marketCapBln": 55,
+      "avgVolume": 9500000,
+      "exchange": "NYSE",
+      "yahooTicker": "FCX"
+    },
+    {
+      "ticker": "NEM",
+      "name": "Newmont Corp.",
+      "sector": "Materials",
+      "marketCapBln": 50,
+      "avgVolume": 7500000,
+      "exchange": "NYSE",
+      "yahooTicker": "NEM"
+    },
+    {
+      "ticker": "AEP",
+      "name": "American Electric Power",
+      "sector": "Utilities",
+      "marketCapBln": 50,
+      "avgVolume": 3200000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "AEP"
+    },
+    {
+      "ticker": "D",
+      "name": "Dominion Energy Inc.",
+      "sector": "Utilities",
+      "marketCapBln": 45,
+      "avgVolume": 4500000,
+      "exchange": "NYSE",
+      "yahooTicker": "D"
+    },
+    {
+      "ticker": "EXC",
+      "name": "Exelon Corp.",
+      "sector": "Utilities",
+      "marketCapBln": 40,
+      "avgVolume": 5500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "EXC"
+    },
+    {
+      "ticker": "SAP",
+      "name": "SAP SE",
+      "sector": "Technology",
+      "marketCapBln": 280,
+      "avgVolume": 2200000,
+      "exchange": "XETRA",
+      "yahooTicker": "SAP.DE"
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding NV",
+      "sector": "Technology",
+      "marketCapBln": 350,
+      "avgVolume": 2800000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "ASML"
+    },
+    {
+      "ticker": "SIE.DE",
+      "name": "Siemens AG",
+      "sector": "Industrials",
+      "marketCapBln": 150,
+      "avgVolume": 1800000,
+      "exchange": "XETRA",
+      "yahooTicker": "SIE.DE"
+    },
+    {
+      "ticker": "ALV.DE",
+      "name": "Allianz SE",
+      "sector": "Financials",
+      "marketCapBln": 110,
+      "avgVolume": 1200000,
+      "exchange": "XETRA",
+      "yahooTicker": "ALV.DE"
+    },
+    {
+      "ticker": "DTE.DE",
+      "name": "Deutsche Telekom AG",
+      "sector": "Communication Services",
+      "marketCapBln": 140,
+      "avgVolume": 5500000,
+      "exchange": "XETRA",
+      "yahooTicker": "DTE.DE"
+    },
+    {
+      "ticker": "AIR.PA",
+      "name": "Airbus SE",
+      "sector": "Industrials",
+      "marketCapBln": 120,
+      "avgVolume": 1500000,
+      "exchange": "EURONEXT",
+      "yahooTicker": "AIR.PA"
+    },
+    {
+      "ticker": "MC.PA",
+      "name": "LVMH Moet Hennessy",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 350,
+      "avgVolume": 900000,
+      "exchange": "EURONEXT",
+      "yahooTicker": "MC.PA"
+    },
+    {
+      "ticker": "OR.PA",
+      "name": "L'Oreal SA",
+      "sector": "Consumer Staples",
+      "marketCapBln": 220,
+      "avgVolume": 600000,
+      "exchange": "EURONEXT",
+      "yahooTicker": "OR.PA"
+    },
+    {
+      "ticker": "SAN.PA",
+      "name": "Sanofi SA",
+      "sector": "Healthcare",
+      "marketCapBln": 130,
+      "avgVolume": 2200000,
+      "exchange": "EURONEXT",
+      "yahooTicker": "SAN.PA"
+    },
+    {
+      "ticker": "TTE.PA",
+      "name": "TotalEnergies SE",
+      "sector": "Energy",
+      "marketCapBln": 150,
+      "avgVolume": 3500000,
+      "exchange": "EURONEXT",
+      "yahooTicker": "TTE.PA"
+    },
+    {
+      "ticker": "BAS.DE",
+      "name": "BASF SE",
+      "sector": "Materials",
+      "marketCapBln": 45,
+      "avgVolume": 2800000,
+      "exchange": "XETRA",
+      "yahooTicker": "BAS.DE"
+    },
+    {
+      "ticker": "MBG.DE",
+      "name": "Mercedes-Benz Group",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 65,
+      "avgVolume": 2200000,
+      "exchange": "XETRA",
+      "yahooTicker": "MBG.DE"
+    },
+    {
+      "ticker": "BMW.DE",
+      "name": "BMW AG",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 55,
+      "avgVolume": 1200000,
+      "exchange": "XETRA",
+      "yahooTicker": "BMW.DE"
+    },
+    {
+      "ticker": "ADS.DE",
+      "name": "adidas AG",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 40,
+      "avgVolume": 1500000,
+      "exchange": "XETRA",
+      "yahooTicker": "ADS.DE"
+    },
+    {
+      "ticker": "MUV2.DE",
+      "name": "Munich Re",
+      "sector": "Financials",
+      "marketCapBln": 65,
+      "avgVolume": 400000,
+      "exchange": "XETRA",
+      "yahooTicker": "MUV2.DE"
+    },
+    {
+      "ticker": "NESN.SW",
+      "name": "Nestle SA",
+      "sector": "Consumer Staples",
+      "marketCapBln": 250,
+      "avgVolume": 3500000,
+      "exchange": "SIX",
+      "yahooTicker": "NESN.SW"
+    },
+    {
+      "ticker": "NOVN.SW",
+      "name": "Novartis AG",
+      "sector": "Healthcare",
+      "marketCapBln": 210,
+      "avgVolume": 4500000,
+      "exchange": "SIX",
+      "yahooTicker": "NOVN.SW"
+    },
+    {
+      "ticker": "ROG.SW",
+      "name": "Roche Holding AG",
+      "sector": "Healthcare",
+      "marketCapBln": 200,
+      "avgVolume": 2200000,
+      "exchange": "SIX",
+      "yahooTicker": "ROG.SW"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike Holdings",
+      "sector": "Technology",
+      "marketCapBln": 85,
+      "avgVolume": 5000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "CRWD"
+    },
+    {
+      "ticker": "DDOG",
+      "name": "Datadog Inc.",
+      "sector": "Technology",
+      "marketCapBln": 45,
+      "avgVolume": 5500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "DDOG"
+    },
+    {
+      "ticker": "ZS",
+      "name": "Zscaler Inc.",
+      "sector": "Technology",
+      "marketCapBln": 32,
+      "avgVolume": 2000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "ZS"
+    },
+    {
+      "ticker": "SNOW",
+      "name": "Snowflake Inc.",
+      "sector": "Technology",
+      "marketCapBln": 55,
+      "avgVolume": 6000000,
+      "exchange": "NYSE",
+      "yahooTicker": "SNOW"
+    },
+    {
+      "ticker": "NET",
+      "name": "Cloudflare Inc.",
+      "sector": "Technology",
+      "marketCapBln": 38,
+      "avgVolume": 7000000,
+      "exchange": "NYSE",
+      "yahooTicker": "NET"
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "sector": "Technology",
+      "marketCapBln": 120,
+      "avgVolume": 4500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "PANW"
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "sector": "Technology",
+      "marketCapBln": 68,
+      "avgVolume": 12000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "MRVL"
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm Holdings",
+      "sector": "Technology",
+      "marketCapBln": 150,
+      "avgVolume": 8000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "ARM"
+    },
+    {
+      "ticker": "TTD",
+      "name": "The Trade Desk",
+      "sector": "Technology",
+      "marketCapBln": 30,
+      "avgVolume": 4000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "TTD"
+    },
+    {
+      "ticker": "UBER",
+      "name": "Uber Technologies",
+      "sector": "Technology",
+      "marketCapBln": 145,
+      "avgVolume": 18000000,
+      "exchange": "NYSE",
+      "yahooTicker": "UBER"
+    },
+    {
+      "ticker": "DASH",
+      "name": "DoorDash Inc.",
+      "sector": "Technology",
+      "marketCapBln": 65,
+      "avgVolume": 4500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "DASH"
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase Global",
+      "sector": "Financials",
+      "marketCapBln": 45,
+      "avgVolume": 10000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "COIN"
+    },
+    {
+      "ticker": "SHOP",
+      "name": "Shopify Inc.",
+      "sector": "Technology",
+      "marketCapBln": 90,
+      "avgVolume": 7000000,
+      "exchange": "NYSE",
+      "yahooTicker": "SHOP"
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology",
+      "sector": "Communication Services",
+      "marketCapBln": 80,
+      "avgVolume": 2500000,
+      "exchange": "NYSE",
+      "yahooTicker": "SPOT"
+    },
+    {
+      "ticker": "SQ",
+      "name": "Block Inc.",
+      "sector": "Financials",
+      "marketCapBln": 35,
+      "avgVolume": 8000000,
+      "exchange": "NYSE",
+      "yahooTicker": "SQ"
+    },
+    {
+      "ticker": "RBLX",
+      "name": "Roblox Corp.",
+      "sector": "Communication Services",
+      "marketCapBln": 32,
+      "avgVolume": 12000000,
+      "exchange": "NYSE",
+      "yahooTicker": "RBLX"
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks",
+      "sector": "Technology",
+      "marketCapBln": 110,
+      "avgVolume": 2500000,
+      "exchange": "NYSE",
+      "yahooTicker": "ANET"
+    },
+    {
+      "ticker": "WDAY",
+      "name": "Workday Inc.",
+      "sector": "Technology",
+      "marketCapBln": 60,
+      "avgVolume": 3000000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "WDAY"
+    },
+    {
+      "ticker": "MNST",
+      "name": "Monster Beverage",
+      "sector": "Consumer Staples",
+      "marketCapBln": 50,
+      "avgVolume": 5500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "MNST"
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet Inc.",
+      "sector": "Technology",
+      "marketCapBln": 70,
+      "avgVolume": 3500000,
+      "exchange": "NASDAQ",
+      "yahooTicker": "FTNT"
+    }
+  ],
+  "wildcards": [
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "sector": "Technology",
+      "marketCapBln": 55,
+      "avgVolume": 35000000,
+      "exchange": "NYSE",
+      "rationale": "AI/Defense leader with strong government contract pipeline and expanding commercial business",
+      "yahooTicker": "PLTR"
+    },
+    {
+      "ticker": "MELI",
+      "name": "MercadoLibre Inc.",
+      "sector": "Consumer Discretionary",
+      "marketCapBln": 85,
+      "avgVolume": 600000,
+      "exchange": "NASDAQ",
+      "rationale": "Dominant LatAm e-commerce and fintech platform with secular growth in underpenetrated market",
+      "yahooTicker": "MELI"
+    },
+    {
+      "ticker": "NU",
+      "name": "Nu Holdings Ltd.",
+      "sector": "Financials",
+      "marketCapBln": 45,
+      "avgVolume": 18000000,
+      "exchange": "NYSE",
+      "rationale": "Fastest-growing digital bank globally with 100M+ customers in LatAm",
+      "yahooTicker": "NU"
+    }
+  ]
+}
